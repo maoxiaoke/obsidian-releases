@@ -33724,5 +33724,12 @@
     "author": "Hyunyoung Park",
     "description": "Page-style reading and navigation for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lugglory/pagemode"
+  },
+  {
+    "id": "image-actions",
+    "name": "Image Actions",
+    "author": "maoxiaoke",
+    "description": "Copy any image to the clipboard, reveal it in your file explorer, or open it in your browser — from a hover toolbar.",
+    "repo": "maoxiaoke/obsidian-image-actions"
   }
 ]
